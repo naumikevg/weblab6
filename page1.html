@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>ЛР6 - Ввід даних (Page 1)</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <header class="header">
+    <div class="x">Lab 6</div>
+    <h1>Адміністративна панель</h1>
+  </header>
+
+  <div class="two">
+    <h3>Навігація</h3>
+    <ul>
+      <li><a href="page1.html"><b>Редагування (Page 1)</b></a></li>
+      <li><a href="page2.html">Перегляд (Page 2)</a></li>
+    </ul>
+    <p>Тут ви створюєте блоки, які з'являться на другій сторінці.</p>
+  </div>
+
+  <div class="three">
+    <h2>Конструктор "Collapse"</h2>
+    
+    <div class="admin-panel">
+        <h4>1. Створити елемент</h4>
+        <input type="text" id="inpTitle" placeholder="Заголовок (напр. 'Новини спорту')">
+        <textarea id="inpContent" rows="3" placeholder="Текст контенту..."></textarea>
+        <button id="btnAdd">Додати в список</button>
+    </div>
+
+    <div class="admin-panel">
+        <h4>2. Список для збереження</h4>
+        <div id="previewList">
+            <i style="color:gray">Список порожній</i>
+        </div>
+        <hr>
+        <button id="btnSave" class="save-btn">ЗБЕРЕГТИ НА СЕРВЕР</button>
+        <p id="statusMessage" style="margin-top:10px; font-weight:bold;"></p>
+    </div>
+  </div>
+
+  <div class="four">
+    <h3>Інфо</h3>
+    <p>Додайте заголовок та текст, натисніть "Додати". Потім натисніть "Зберегти на сервер".</p>
+  </div>
+
+  <div class="five">
+    <p>Статичний блок 5</p>
+  </div>
+
+  <div class="six">
+    <div class="y">Footer</div>
+    <p>Lab 6 Variant 2</p>
+  </div>
+
+  <script src="script1.js"></script>
+</body>
+</html>
